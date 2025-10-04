@@ -9,6 +9,7 @@ public class MergeSort {
         int n;
 
         try {
+            System.out.println("Введите размер списка");
             n = scanner.nextInt();
         } catch (InputMismatchException e) {
             System.out.println("Введите целое число больше 0");

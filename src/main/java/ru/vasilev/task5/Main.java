@@ -7,11 +7,10 @@ public class Main {
     public static void main(String[] args) throws InterruptedException {
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Введите количество секунд");
-
         int n;
 
         try {
+            System.out.println("Введите количество секунд");
             n = scanner.nextInt();
         } catch (InputMismatchException e) {
             System.out.println("Введите число");
